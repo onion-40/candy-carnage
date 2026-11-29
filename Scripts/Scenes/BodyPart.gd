@@ -114,7 +114,7 @@ func _show_gain_text() -> void:
 	if organs > 0:
 		parts.append("+%d organs" % organs)
 	if eyeballs > 0:
-		parts.append("+%d eyeballs" % eyeballs)
+		parts.append("+%d tissues" % eyeballs)
 
 	var label = Label.new()
 	label.text = ", ".join(parts)
