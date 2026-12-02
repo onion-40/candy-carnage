@@ -2,8 +2,6 @@
 
 A 2D tower-defense prototype made with Godot 4.7.
 
-## Note: Candy Carnage is still in prototyping phase, so most elements are still in blobs and squares.
-
 ## Run it
 
 1. **Download this repo as ZIP**
