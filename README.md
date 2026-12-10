@@ -52,3 +52,8 @@ Work in Progress:
 - Main Menu, Level Select, and Game Menu has been implemented (with design)
 - Inserted Assets and Sprites, icons for tower and special character buttons are not present yet
 - Inserted Menu Music and Game Music
+
+## UPDATE 1.5.0
+- Added animations for skunk rogue attacks and hero attacks
+- Inserted projectile sprite for cannon
+- Changed Game Icon and Logo 
