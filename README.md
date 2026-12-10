@@ -17,6 +17,8 @@ A **How to Play** popup opens when the game starts. Reopen it any time with the 
 - **Left-click a blue tower spot** to select it (it turns yellow), then pick a tower in the bottom HUD to build it there (Laser costs 15 bones and 5 organs, Cannon costs 25 bones and 7 organs). A greyed-out button means you can't afford it yet.
 - Towers shoot the nearest enemy in range. A killed enemy drops a random body part on the ground: bones (60%), organs (35%) or eyeballs (5%). **Click it to collect it**, otherwise it is collected automatically after 8 seconds.
 - **Click a tower** to open its panel, then **Upgrade** (up to level 3) or **Sell** (refunds half the build cost).
+- **Towers Decay!** remember to **click the repair button** to recover the tower's health for 6 secs at no cost.
+- If you want to instantly recover your tower's health, **click upgrade** and meet the resource requirements for the upgrade. 
 - **Click the Special Character Button** to enable special character ability/deployment.
 - **Right-Click to cancel Special Character deployment** if you chose not to deploy.
 - **Use your cursor to choose where to deploy your special character**
